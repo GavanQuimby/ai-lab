@@ -18,7 +18,8 @@ Turning on HTTPS in Tailscale lists machine names in a public certificate log. T
 ## What to hide before posting a screenshot
 IP addresses, Tailscale device names, the ts.net address, the output of `tailscale status`, API keys and tokens.
 
-## Still to confirm for the hardening checkpoint
-- That new sign-ups are turned off in Open WebUI.
-- That the OpenRouter key has a credit limit.
-- That port 3000 fails from the phone on home Wi-Fi with Tailscale off.
+## Checks from the hardening checkpoint, December 28
+- New sign-ups are turned off in Open WebUI, and there is only one account.
+- The OpenRouter key has a 5 dollar limit. An unused key was deleted.
+- The PC's home network address on port 3000 did not load on the phone with Tailscale off.
+- Tailscale Serve is tailnet only, and Funnel is off.

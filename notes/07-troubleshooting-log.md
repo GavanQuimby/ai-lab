@@ -15,5 +15,8 @@ Cause: Tailscale Serve was working, but Open WebUI was not answering yet, becaus
 ## December 19: `tailscale serve status` gave an error about a non-local host target
 Cause: the word "status" was misspelled, so Tailscale read it as an address to share. Fix: retype the command correctly.
 
+## December 28: port 3000 showed a "cross-origin request refused" error
+Cause: another local web app was already using port 3000, so Docker could not publish Open WebUI there, and `docker ps` showed no port. Fix: move the other app to port 3001. Docker then took port 3000 by itself.
+
 ## Lesson: check from the inside out
 When remote access fails, first test the app on the PC itself at localhost:3000. If that fails, the problem is the app, not Tailscale.
